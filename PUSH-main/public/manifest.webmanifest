@@ -1,0 +1,27 @@
+{
+  "name": "Swachh Sahayak",
+  "short_name": "Swachh",
+  "description": "A smart waste management solution for Indian cities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#E0F2F1",
+  "theme_color": "#2196F3",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

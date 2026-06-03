@@ -1,0 +1,17 @@
+
+.scroll-reveal {
+  width: 100%;
+  padding: 5rem 0;
+}
+
+.scroll-reveal-text {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  color: hsl(var(--foreground));
+}
+
+.word {
+  display: inline-block;
+}

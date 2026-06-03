@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "truck-tracking-map",
+      "description": "A placeholder image of a city map for the truck tracking page.",
+      "imageUrl": "https://images.unsplash.com/photo-1620257819748-e6d4a59f2ac3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFwJTIwY2l0eXxlbnwwfHx8fDE3NTg1OTA5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map city"
+    },
+    {
+      "id": "heatmap-city-map",
+      "description": "A placeholder image of a city map for the heatmap.",
+      "imageUrl": "https://images.unsplash.com/photo-1717700299588-ee73dc7de1fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXAlMjBjaXR5fGVufDB8fHx8MTc1ODU5MDk3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map city"
+    },
+    {
+      "id": "reward-voucher-1",
+      "description": "A placeholder image for a generic reward voucher.",
+      "imageUrl": "https://images.unsplash.com/photo-1656821991475-86b1b2ba3c32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2b3VjaGVyJTIwZ2lmdHxlbnwwfHx8fDE3NTg2Mzk2NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "voucher gift"
+    },
+    {
+      "id": "reward-voucher-2",
+      "description": "A placeholder image for a discount coupon.",
+      "imageUrl": "https://images.unsplash.com/photo-1678693361607-2b7b66dce8f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3Vwb24lMjB0aWNrZXR8ZW58MHx8fHwxNzU4NjM5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coupon ticket"
+    },
+    {
+      "id": "reward-voucher-3",
+      "description": "A placeholder image for a food discount voucher.",
+      "imageUrl": "https://images.unsplash.com/photo-1551365343-8f7fc4372005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwZGlzY291bnR8ZW58MHx8fHwxNzU4NjM5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food discount"
+    },
+    {
+      "id": "auction-cardboard",
+      "description": "A placeholder image for a pile of cardboard scrap for auction.",
+      "imageUrl": "https://images.unsplash.com/photo-1632147386939-8449cc16ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJkYm9hcmQlMjBzY3JhcHxlbnwwfHx8fDE3NTg2Mzk2NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cardboard scrap"
+    },
+    {
+      "id": "auction-plastic-bottles",
+      "description": "A placeholder image for a pile of plastic bottles for auction.",
+      "imageUrl": "https://images.unsplash.com/photo-1637251393207-6c870eaca402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwbGFzdGljJTIwYm90dGxlc3xlbnwwfHx8fDE3NTg1ODU4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plastic bottles"
+    },
+    {
+      "id": "auction-scrap-metal",
+      "description": "A placeholder image for a pile of scrap metal for auction.",
+      "imageUrl": "https://images.unsplash.com/photo-1617303331806-3d6b58e03241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY3JhcCUyMG1ldGFsfGVufDB8fHx8MTc1ODYxMjE5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scrap metal"
+    },
+    {
+      "id": "auction-e-waste",
+      "description": "A placeholder image for a pile of e-waste for auction.",
+      "imageUrl": "https://images.unsplash.com/photo-1512237017014-1b4a7fa57654?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlLXdhc3RlJTIwY29tcHV0ZXJzfGVufDB8fHx8MTc1ODYzOTY2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "e-waste computers"
+    },
+    {
+      "id": "gallery-plastic-waste",
+      "description": "A collection of plastic waste.",
+      "imageUrl": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGFzdGljJTIwd2FzdGV8ZW58MHx8fHwxNzU4NzMwMjYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plastic waste"
+    },
+    {
+      "id": "gallery-metal-scrap",
+      "description": "A pile of scrap metal.",
+      "imageUrl": "https://images.unsplash.com/photo-1551029223-144937453472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY3JhcCUyMG1ldGFsfGVufDB8fHx8MTc1ODcxODc4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scrap metal"
+    },
+    {
+      "id": "gallery-e-waste",
+      "description": "A pile of electronic waste.",
+      "imageUrl": "https://images.unsplash.com/photo-1605809754399-52161a4155b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlLXdhc3RlfGVufDB8fHx8MTc1ODcxODc4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "e-waste"
+    },
+    {
+      "id": "gallery-paper-waste",
+      "description": "A stack of old newspapers for recycling.",
+      "imageUrl": "https://images.unsplash.com/photo-1585832349132-ce36e6347317?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXBlciUyMHdhc3RlfGVufDB8fHx8MTc1ODcxODc4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paper waste"
+    },
+    {
+      "id": "gallery-glass-bottles",
+      "description": "A collection of glass bottles for recycling.",
+      "imageUrl": "https://images.unsplash.com/photo-1550352419-719a9a657683?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnbGFzcyUyMGJvdHRsZXMlMjByZWN5Y2xpbmd8ZW58MHx8fHwxNzU4NzE4NzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glass bottles"
+    },
+    {
+      "id": "gallery-organic-waste",
+      "description": "Compost pile with organic kitchen scraps.",
+      "imageUrl": "https://images.unsplash.com/photo-1603525141155-83e878536643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmdhbmljJTIwd2FzdGV8ZW58MHx8fHwxNzU4NzE4NzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "organic waste"
+    },
+    {
+      "id": "gallery-landfill",
+      "description": "A large landfill site.",
+      "imageUrl": "https://images.unsplash.com/photo-1582542468113-753913f11463?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYW5kZmlsbHxlbnwwfHx8fDE3NTg3MTg3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "landfill"
+    }
+  ]
+}

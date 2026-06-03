@@ -1,0 +1,83 @@
+
+.star-border-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  text-decoration: none;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.inner-content {
+  display: inherit;
+  gap: inherit;
+  align-items: inherit;
+  justify-content: inherit;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  background-color: transparent;
+}
+
+.border-gradient-top,
+.border-gradient-bottom {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.border-gradient-top {
+  top: -50%;
+  left: -50%;
+  animation: moveTop var(--speed, 6s) linear infinite;
+}
+
+.border-gradient-bottom {
+  bottom: -50%;
+  right: -50%;
+  animation: moveBottom var(--speed, 6s) linear infinite;
+}
+
+
+@keyframes moveTop {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(50%, 0);
+  }
+  50% {
+    transform: translate(50%, 50%);
+  }
+  75% {
+    transform: translate(0, 50%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes moveBottom {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, -50%);
+  }
+  75% {
+    transform: translate(0, -50%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}

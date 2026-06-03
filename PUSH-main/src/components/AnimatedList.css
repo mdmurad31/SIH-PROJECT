@@ -1,0 +1,54 @@
+.scroll-list-container {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.scroll-list {
+  height: 100%;
+  overflow-y: auto;
+  padding-right: 1rem; /* for scrollbar */
+}
+
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.item {
+  transition: all 0.2s ease-in-out;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+}
+
+.item.selected {
+  background-color: hsl(var(--muted));
+  border-color: hsl(var(--border));
+}
+
+.item-text {
+  padding: 1rem;
+}
+
+.top-gradient,
+.bottom-gradient {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50px;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.top-gradient {
+  top: 0;
+  background: linear-gradient(to bottom, hsl(var(--background)), transparent);
+}
+
+.bottom-gradient {
+  bottom: 0;
+  background: linear-gradient(to top, hsl(var(--background)), transparent);
+}

@@ -1,0 +1,54 @@
+/* From Uiverse.io by mrhyddenn */
+.loader {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(hsl(var(--accent)), hsl(var(--primary)), hsl(var(--chart-3)));
+  animation: animate7712 1.2s linear infinite;
+}
+
+@keyframes animate7712 {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loader span {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(hsl(var(--accent)), hsl(var(--primary)), hsl(var(--chart-3)));
+}
+
+.loader:after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  background: hsl(var(--primary-foreground));
+  border-radius: 50%;
+}
+
+.loader span:nth-child(1) {
+  filter: blur(2px);
+}
+
+.loader span:nth-child(2) {
+  filter: blur(4px);
+}
+
+.loader span:nth-child(3) {
+  filter: blur(10px);
+}
+
+.loader span:nth-child(4) {
+  filter: blur(20px);
+}
